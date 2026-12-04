@@ -10,6 +10,8 @@ Unofficial personal reference notes for the Roland MC-303 Groovebox (1996), writ
 - **[deep_inside_instructions_v2.md](./deep_inside_instructions_v2.md)**: Start here for the same seven-pattern build as a self-contained, button-by-button walkthrough: empty slots, sounds and lengths, drums recorded first as the rhythm guide, then keys, voice and bass. Every pass has a phone-width pad/octave/bar grid showing hits, chords or bass ties. The bass can be built from four recorded two-bar cells with Part Copy instead of re-tapping every bar, followed by one-time transposes, timing cleanup and the finished `S-3` Song. No analysis grids or optional extra layers.
 - **[raw.md](./raw.md)**: Full stem-analysis review, corrections, confidence limits and reproducibility notes. [`analysis/deep_inside/`](./analysis/deep_inside/) contains the analysis script, regenerated CSV/JSON data, all six DrumSep candidate lanes, quality flags and model/library provenance; no audio is committed.
 - **[next_steps.md](./next_steps.md)**: The core features the other notes don't cover, each as a short step-by-step on the finished track: the arpeggiator, effects (reverb, delay, chorus), fixing a take without re-recording (Transpose, Velocity, Gate Time, Shift Clock), editing the Song (Insert Pattern, Song Loop) and performing live (next-pattern queue, Pattern Sets, Variation Patterns, Realtime Transpose).
+- **[freestyle_deep_house.md](./freestyle_deep_house.md)**: A two-pattern, 8-bar jam session (`U11`–`U12`, `119.0` BPM, D Dorian) built around Deeper Shades of House (DSOH) and live hardware-jamming feel: warm 909/House drums + congas, Rhodes 7th/9th chords, gliding SH-101 sub-bass, dub delay & chorus, single fixed Pad Velocity (`100`), Pattern Set flipping, and five rounds of live filter/delay/LFO/mute tweaking and freestyle soloing.
+- **[freestyle_liquid_dnb.md](./freestyle_liquid_dnb.md)**: A two-pattern, 8-bar liquid drum & bass jam session (`U13`–`U14`, `172.0` BPM / 86 BPM half-time feel, A Minor) built on `d06` Jungle Set, Rhodes 9th chords, `jungle pad`, gliding SH-101 sub, `Hall 2` reverb + chorus/flanger, a tempo-slowdown drum recording tip, Pattern Set drops, and five rounds of live tweaking, breakbeat mute surgery, Realtime Transpose and freestyle soloing.
 
 ## Accuracy
 
@@ -21,6 +23,7 @@ Unofficial personal reference notes for the Roland MC-303 Groovebox (1996), writ
 - **deep_inside_instructions.md / raw.md** use machine analysis, not listening or hardware tests. The 2015 remixes-album tag does not prove this is a remix; the unnamed track is consistent with an original reissue. Timing/bass have stronger evidence than instrument identities, chord voicings, vocal pitches or ghost hits. The recipe uses 202 complete bars; the data separately includes the partial tail as analysis bar 203. Neural amplitude is not original MIDI velocity. Factory voice tones cannot reproduce the actual sampled vocal.
 - **deep_inside_instructions_v2.md** uses the original recipe's notes and pass ranges with explicit button routines from **record_cheat.md** and **next_steps.md**. It has not been tested on hardware and is still an interpretation, not a verified transcription. It fixes the formerly discretionary keys/voice thinning into repeatable passes, starts with dry sounds and uses tied step entry or two-bar Part Copy cells for bass. Recording drums first, the visual pass grids and the copy workflow change the presentation, not the notes, velocities or arrangement. The Part Copy Pad `2` shortcut, same-pattern copying, Transpose shortcut and Song Loop page position remain *(unconfirmed)*.
 - **next_steps.md** follows the Owner's Manual (pp.14–19, 30–35, 38–41, 48, 65–66, 69–72) and has not been tested on a physical unit. Transpose (Pad `6`), Shift Clock (Pad `9`) and the Song Loop page position are inferred from the manual's order, because the scan doesn't show them clearly. The effect and arpeggio suggestions for the track are by ear.
+- **freestyle_deep_house.md / freestyle_liquid_dnb.md** follow the 1996 Owner's Manual (pp. 14–35, 38–41, 46–66, 90–93, 98), **record_cheat.md**, **next_steps.md** and **sample_bank.md**, including the `d06` Jungle Set and `d07` House Set note maps from manual pp. 90–93 and `PORTAMENTO` on pp. 22–23. Neither has been tested on a physical MC-303; knob levels, effect values and musical motifs are by ear, and exiting Quantize Select remains *(unconfirmed)*.
 
 ## Sources
 
@@ -37,6 +40,10 @@ Unofficial personal reference notes for the Roland MC-303 Groovebox (1996), writ
 - [Discogs: Hardrive – Deep Inside (Strictly Rhythm SR EP2, 1993)](https://www.discogs.com/release/20174-Hardrive-Deep-Inside)
 - [diggerdigger: Deep Inside by Hardrive](https://diggerdigger.com/track/hardrive-deep-inside/)
 - [Insomniac: Hardrive "Deep Inside"](https://www.insomniac.com/music/from-the-crate-hardrive-deep-inside/)
+- [Deeper Shades of House (Lars Behrenroth)](https://podcasts.apple.com/us/podcast/deeper-shades-of-house-weekly-deep-house-podcast/id205578441)
+- [Telekom Electronic Beats: KiNK live set advice](https://www.electronicbeats.net/kink-live-set-advice/)
+- [BeatKey: Deep House Production Guide](https://beatkey.app/how-to-make-deep-house-music) & [Liquid DnB Production Guide](https://beatkey.app/how-to-make-liquid-dnb-music)
+- [SONAA: Deep House](https://sonaa.ca/en/styles/house/deep-house/) & [Liquid Drum and Bass](https://sonaa.ca/styles/breaks/liquid-drum-and-bass/)
 
 ## Disclaimer
 
