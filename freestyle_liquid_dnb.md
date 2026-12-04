@@ -7,7 +7,7 @@ At `172.0` BPM, 8 bars = **11 seconds** per pass — fast to lay down, zero tedi
 
 > **Vibe & inspiration:** Built in the spirit of **LTJ Bukem** (*Good Looking / Logical Progression* — lush Roland D-50/JV-style pads, jazz rides, shakuhachi flute), **Calibre** (warm restraint, melodic gliding sub-bass, dubby space), **Lenzman** & **LSB** (late-night Rhodes 9th chords, soulful vocal haze, smooth rolling two-step) and **London Elektricity** (organic live interplay over fast drums).
 
-> **Verification note:** Nothing here has been tested on a physical MC-303. Button sequences, Part parameters (`PORTAMENTO`, `LFO`, `ENVELOPE`, effects, `SHUFFLE`, `TRANSPOSE`) and the **Rhythm Set `d06` (`Jungle Set`)** pad map are cross-checked against the 1996 Roland MC-303 Owner's Manual (pp. 14–35, 38–41, 46–66, 90–91, 98), [record_cheat.md](./record_cheat.md) and [next_steps.md](./next_steps.md). Tone codes follow [sample_bank.md](./sample_bank.md). Unverified display strings or shortcuts are marked *(unconfirmed)*.
+> **Verification note:** Button sequences, Part parameters (`PORTAMENTO`, `LFO`, `ENVELOPE`, effects, `SHUFFLE`, `TRANSPOSE`) and the **Rhythm Set `d06` (`Jungle Set`)** pad map are cross-checked against the 1996 Roland MC-303 Owner's Manual (pp. 14–35, 38–41, 46–66, 90–91, 98), [record_cheat.md](./record_cheat.md) and [next_steps.md](./next_steps.md). Tone codes follow [sample_bank.md](./sample_bank.md). The TR Drum Grid (`Step Rec 2`), `PART [R–3]` drum-velocity mixing and `PART [5]` grimy ghost snare (`t27-02`, `OCTAVE -1`, Pad `4`) have been confirmed on hardware; the remaining sections are untested on a physical unit and unverified display strings or shortcuts are marked *(unconfirmed)*.
 
 **No rules:** every break, chord voicing and sub line below is a **starting spark**, not a strict sheet. Strip hits, swap tones mid-loop, hold a pad for 16 bars, drop the drums out whenever it feels right — the only rule is having fun.
 
@@ -18,15 +18,16 @@ At `172.0` BPM, 8 bars = **11 seconds** per pass — fast to lay down, zero tedi
 ## What You're Building
 
 - **Tempo:** **`172.0` BPM** — rolling drums at 172 while Rhodes, pads and sub glide at half-time (`86` BPM feel).
-- **Fast-tempo cheat code:** **`172.0` BPM is quick to tap live**, so feel free to turn `TEMPO` down to **`130.0`** while recording the drums (tempo changes during recording are **not** stored — manual p. 47), then spin `TEMPO` back to `172.0` and watch the break take flight!
+- **Zero fast-tapping stress:** all **`PART [R]`** drums are placed directly on the **16-pad TR Drum Grid (`Step Rec 2`)** while the beat loops, setting each drum's volume right on the **`PART [R]–[3]`** buttons (`20` / `64` / `100` / `127`) as you build it!
 - **Key:** **A Minor** (`Fmaj9 → G6 → Am9 → Em7`) — all white keys on the MC-303 pads, and only **one finger shifts** between chords.
-- **Velocity kept simple:** set Pad Velocity **once** to **`100`** and leave it there. Shape the balance live with the **`LEVEL`** knob.
-- **5 Parts** *(leaving Parts 5–7 spare)*:
+- **Melodic velocity kept simple:** set Pad Velocity **once** to **`100`** for Parts `1–4` and mix them live with the **`LEVEL`** knob.
+- **5 Parts** *(plus optional `PART [5]` for a filtered grimy ghost snare, leaving `6–7` spare)*:
   - **`R` Drums:** **`d06`** (`Jungle Set`) — punchy `Jungle BD 1`, snappy `Jungle SD 2`, ghost `Jungle SD 1`, `Real CH 1`, rolling `Jungle Tamb` & `Room OH` (all at `OCTAVE -2`!) + optional acoustic `Ride Cymbal` (`OCTAVE -1`).
   - **`1` Rhodes:** **`t10-03`** (`e.piano 1`) — warm soulful Rhodes chords (1 voice per note, zero voice-stealing).
   - **`2` Liquid Pad:** **`t05-09`** (`jungle pad`) — Roland's actual 1996 atmospheric DnB pad, pre-wired to the `LFO` filter knob!
   - **`3` Gliding Sub:** **`t02-09`** (`101 bass 2`) — warm SH-101 sub-bass with **Portamento ON** (mono + Calibre glides!), tucked dark so it doubles as a pure sub *and* a growly liquid bass when you twist `CUTOFF` live. *(Want pure glass sub? Swap to `t02-12` `sine bass`.)*
   - **`4` Freestyle Toy:** **`t16-22`** (`shakuhachi`) — classic '90s Good Looking bamboo flute for live solos (with a Tone Swap menu in Round 4).
+  - **`5` Grimy Ghost Snare *(optional upgrade)*:** **`t27-02`** (`jngl. SD kit 1`, Pad `4` at `OCTAVE -1`) — gives the ghost snare its own dark `CUTOFF`, tight `DECAY` and `LEVEL` knobs without dulling the rest of the kit!
 - **2 Patterns** (`8` bars each):
   - **`U13`:** full rolling liquid DnB drop.
   - **`U14`:** copied from `U13`, kick and snares stripped out — weightless floating hats, Rhodes, `jungle pad` and sub for goosebump live drops!
@@ -97,33 +98,55 @@ We set up **`U13`** once, then copy it to `U14` later.
 
 ---
 
-## Phase 3: Quick Realtime Routine (Only 8 Bars!)
+## Phase 3: Two Easy Recording Routines (Only 8 Bars!)
+
+### 3A. Drum Grid Routine (`PART [R]` — Keyboard Pads + `PART` Volume Buttons)
+Used for **all drums in Phase 4** — dead-tight at 172 BPM with zero live-tapping stress, and you mix each drum's volume right on the `PART` buttons as you place it:
+
+1. **Enter TR Drum Grid (`Step Rec 2`):** stopped on `U13`, press **`[REC]`** (check `bEt 4-4`, `LGH 8`), press **`PART [R]`**, then press **`[REC]` a second time** (**`STEP REC`** lights) → press **`[PLAY]`**. *(The beat loops continuously while you program!)*
+2. **Set 16-step grid:** press **`[SCALE / MEASURE]`** until the **16th-note** indicator lights (Pads `1–16` are now the 16 steps of the current bar).
+3. **Pick a drum sound:** hold **`[SHIFT]`** (check **`OCTAVE -2`**, or `-1` for ride), tap that drum's pad to hear & select it, then **release `[SHIFT]`**.
+4. **Set that drum's volume with `PART [R]–[3]`** *(changes velocity for hits you place next; hold any of the four buttons + turn `[VALUE]` to customize its exact number)*:
+   - **`PART [R]`** = **`20`** *(whisper-soft — or hold + dial `45–55` for subtle ghosts)*
+   - **`PART [1]`** = **`64`** *(sweet spot for hats, jungle tamb, ride, crash & ghost snare)*
+   - **`PART [2]`** = **`100`** *(main snare)*
+   - **`PART [3]`** = **`127`** *(punchy kick)*
+5. **Place the steps:** tap **Keyboard Pads `1–16`** to light (add) or unlight (remove) hits in the current bar.
+6. **Step across all 8 bars:** press **`[FWD]`** to move to bar 2, repeat through bar `8` (`[BWD]` steps back).
+7. **Switch drums anytime without stopping:** repeat steps 3–6 for the next drum, then press **`[STOP]`** when done! *(Want to tweak one drum's volume later? Select it, unlight its pads, pick a new `PART [R]–[3]` volume button, and re-light them.)*
+
+### 3B. Quick Realtime Routine (Melodic Parts `1`, `2`, `3`)
+Used for Rhodes, sub bass and pad in **Phase 5** (half-time chords — effortless in 11 seconds!):
 
 1. **Select Part:** **`[PART SELECT]`** (steady) → the card's **`PART`**. (`[PTN SET]`, `[RPS SET]`, `[ARPEGGIO ON]`, `[FUNC]` dark.)
-2. **Set Octave:** press **`OCTAVE [-] / [+]`** to the card's octave. Tap pads once to hear the hits.
-3. **Arm:** press **`[REC]`** (blinks). Check **`bEt 4-4`**, **`LGH 8`**, **`Cnt 1`**, **`LoP on`** with `SELECT` and `[VALUE]`. Press the card's **`PART`** button again.
-4. **Quantize:** press **`[QUANTIZE]`** until **GRID** is lit *(for drums, chords, bass)* — or **all dark** for pad/freestyle.
-5. **Tempo comfort (optional):** if `172.0` feels fast for drum passes, lower `TEMPO` to **`130.0`** before pressing `[PLAY]` (or with `SELECT [<]` broken, tap **`[TAP]`** 4 times at a relaxed ~130 BPM—works only *after* Step 13 has saved your fast BPM). **Never run Setup Write while slowed!** Restore `172.0` right after (or flip to another pattern and back to `U13` to reload its saved BPM).
+2. **Set Octave:** press **`OCTAVE [-] / [+]`** to the card's octave. Tap pads once to check the sound.
+3. **Arm:** press **`[REC]`** once (blinks). Check **`bEt 4-4`**, **`LGH 8`**, **`Cnt 1`**, **`LoP on`** with `SELECT` and `[VALUE]`. Press the card's **`PART`** button again.
+4. **Quantize:** press **`[QUANTIZE]`** until **GRID** is lit *(for Rhodes & bass)* — or **all dark** for the floating pad.
+5. **Tempo comfort (optional):** want more time to place a chord? Tap **`[TAP / LOOP REST]`** 3–4 times at a slower tempo before pressing `[PLAY]` *(works only after Step 13 has saved your fast BPM)*. **Never run Setup Write while slowed!** Stop and flip one click away from `U13` and back to reload your saved fast BPM.
 6. **Play & Stop:** press **`[PLAY]`**, wait 4 clicks, play **bars 1–8**, then press **`[STOP]`** in the blank 9th Loop Rest bar. *(Hands off the knobs!)*
-
-> **Alternative for Drums (TR Drum Grid):** prefer lighting up steps like a TR-909 instead of tapping at 172 BPM? After pressing `[REC]` and `PART [R]`, press **`[REC]` a second time** (`STEP REC` lights) → **`[PLAY]`**. Hold `[SHIFT]` + tap a drum pad to select it, release `[SHIFT]`, then toggle steps `1–16` live! Use `[FWD]`/`[BWD]` to step across bars 1–8 (see [record_cheat.md](./record_cheat.md) §4D).
 
 ---
 
-## Phase 4: Lay Down the Rolling Break First (`U13` · Part `R`)
+## Phase 4: Lay Down the Rolling Break on the Keyboard Grid (`U13` · Part `R`)
 
-Every core drum in **`d06` (`Jungle Set`)** sits right at **`OCTAVE -2`** (verified from Owner's Manual pp. 90–91):
+Use **Routine 3A (`Step Rec 2`)** so every hit locks to the 16-step grid and every drum sits at the right volume via **`PART [R]–[3]`**.
+
+Every core drum in **`d06` (`Jungle Set`)** sits right at **`OCTAVE -2`** (Owner's Manual pp. 90–91):
 
 - **`02`** = `Jungle BD 1` (tight kick) · **`01`** = `Jungle 808 BD` (extra boom)
 - **`04`** = `Jungle SD 2` (main snare) · **`06`** = `Jungle SD 1` (ghost snare)
 - **`08`** = `Real CH 1` (rolling hat) · **`10`** = `Jungle Tamb` (break tamb)
 - **`12`** = `Room OH` (open hat) · **`15`** = `909 Crash 1` (crash)
 
-### Pass 1 · `U13` · Part `R` · `OCTAVE -2` · Velocity `100`
-The iconic **liquid two-step** (`boom ··· ka ··· ··boom · ka`): Kick (`02`) on steps `1` and `11`, Snare (`04`) on beats `2` and `4`, plus Crash (`15`) on bar 1 beat 1.
+### Pass 1 · `U13` · Part `R` · `OCTAVE -2` · Kick, Main Snare & Crash
+The iconic **liquid two-step** (`boom ··· ka ··· ··boom · ka`):
+
+- **`[SHIFT]` + Pad `15`** (Crash) → **`PART [1]` (`64`)** → light **Pad `1`** on **bar 1 only**.
+- **`[SHIFT]` + Pad `02`** (Kick) → **`PART [3]` (`127`)** → light **Pads `1` and `11`** on bars `1–8`.
+- **`[SHIFT]` + Pad `04`** (Main Snare) → **`PART [2]` (`100`)** → light **Pads `5` and `13`** on bars `1–8`.
 
 ```text
-U13 · R · OCT -2
+U13 · R · OCT -2 (Grid)
 Bar 1 (with crash)
 Pad  1e&a 2e&a 3e&a 4e&a
 15   X... .... .... ....
@@ -136,38 +159,49 @@ Pad  1e&a 2e&a 3e&a 4e&a
 04   .... X... .... X...
 ```
 
-13. **Save your `U13` Setup now** (make sure `TEMPO` is **`172.0`**, hands off knobs!): hold **`[SHIFT] + [FUNC]`**, press Pad **`[15]`** (`SUrE`), press **`[ENTER]`**.
+13. **Press `[STOP]` and save your `U13` Setup now** (locks in `d06`, Tones `1–4`, LFO, Portamento, Reverb/Chorus sends and your fast BPM — hands off knobs!): hold **`[SHIFT] + [FUNC]`**, press Pad **`[15]`** (`SUrE`), press **`[ENTER]`**.
 
-### Pass 2 · `U13` · Part `R` · `OCTAVE -2` · Velocity `100`
-**The Amen/Think ghost-snare shuffle!** Light second snare (`06` = `Jungle SD 1`) on steps `8` and `10` (plus an optional pickup on `16` every even bar). *Slow `TEMPO` to `130.0` if needed, then return to `172.0` — listen how instantly authentic this sounds!*
+### Pass 2 · `U13` · Rolling Hats & Jungle Tamb (`OCTAVE -2`)
+Re-enter **`Step Rec 2`** (`[REC]` → `PART [R]` → `[REC]` → `[PLAY]`):
 
-```text
-U13 · R · OCT -2
-Bars 1-8 (repeat)
-Pad  1e&a 2e&a 3e&a 4e&a
-06   .... ...X .X.. ....
-```
-
-### Pass 3 · `U13` · Part `R` · `OCTAVE -2` · Velocity `100`
-Rolling `Real CH 1` (`08`) on every 8th note + `Jungle Tamb` (`10`) on the off-beats (`3, 7, 11, 15`). *Try swapping one off-beat for `Room OH` (`12`) on bar 8!*
+- **`[SHIFT]` + Pad `08`** (`Real CH 1`) → **`PART [1]` (`64`)** → light **Pads `1, 3, 5, 7, 9, 11, 13, 15`** on bars `1–8`.
+- **`[SHIFT]` + Pad `10`** (`Jungle Tamb`) → **`PART [1]` (`64`)** *(or hold `PART [R]` + dial `50`)* → light **Pads `3, 7, 11, 15`** on bars `1–8`. *(Optional: swap step `15` on bar 8 to **`[SHIFT]` + Pad `12`** `Room OH`!)*
 
 ```text
-U13 · R · OCT -2
+U13 · R · OCT -2 (Grid)
 Bars 1-8 (repeat)
 Pad  1e&a 2e&a 3e&a 4e&a
 08   X.X. X.X. X.X. X.X.
 10   ..X. ..X. ..X. ..X.
 ```
 
-### Pass 4 *(Optional Bukem Shimmer)* · `U13` · Part `R` · `OCTAVE -1` · Velocity `100`
-Acoustic `Ride Cymbal` (`13` at `OCTAVE -1`, note 59) — skip if you want a cleaner Calibre pocket, or add it for pure 1996 *Logical Progression* magic!
+### Pass 3 *(Optional Bukem Shimmer)* · Acoustic Ride (`OCTAVE -1`)
+Still in **`Step Rec 2`**: **`[SHIFT]` + `OCTAVE [+]`** (to `-1`) + **Pad `13`** (`Ride Cymbal`, note 59) → **`PART [1]` (`64`)** → light **Pads `1, 3, 5, 7, 9, 11, 13, 15`** on bars `1–8` → press **`[STOP]`**. *(Skip if you want a cleaner Calibre pocket or if `OCTAVE [+]` is faulty!)*
 
 ```text
-U13 · R · OCT -1
+U13 · R · OCT -1 (Grid)
 Bars 1-8 (repeat)
 Pad  1e&a 2e&a 3e&a 4e&a
 13   X.X. X.X. X.X. X.X.
 ```
+
+### Pass 4 · The Ghost-Snare Shuffle *(Two Routes)*
+Steps **`8`** and **`10`** give the break that rolling Amen/Think bounce:
+
+```text
+Ghost Snare · Bars 1-8
+Step 1e&a 2e&a 3e&a 4e&a
+Hit  .... ...X .X.. ....
+```
+
+- **Route A (Quick, inside `PART [R]`):** in `Step Rec 2`, **`[SHIFT]` + Pad `06`** (`Jungle SD 1`, `OCTAVE -2`) → **`PART [1]` (`64`)** (or `PART [R]` held + dial `50`) → light **Pads `8` and `10`** on bars `1–8` → `[STOP]`.
+- **Route B (Grimy & Muted Upgrade on `PART [5]` — tested & recommended!):** `Jungle SD 1` on `PART [R]` can sound bright and tonal. Putting the same jungle snare on spare **`PART [5]`** gives it its own dark filter, tight decay and mix knob:
+  1. **`[PART SELECT]`** → **`PART [5]`** → `SELECT [>]` to **`TONE`** → **`t27-02`** (`jngl. SD kit 1`). Set **`OCTAVE -1`** and tap **Pad `4`** to audition.
+  2. **Shape the grime (`PART [5]` selected):** **`[FUNC]` dark** → **`CUTOFF`** **`-20` to `-35`**, **`[ENVELOPE]` lit (`DECAY`)** **`-15` to `-25`**; **`[FUNC]` blinking** → **`LEVEL`** **`70–85`**, **`PANPOT`** **`0`**; return **`[FUNC]` dark**. *(Ensure Reverb/Chorus sends on `PART [5]` are `0`: `[SHIFT]` + Pad `[6]` and Pad `[8]`.)*
+  3. **Save `PART [5]`'s setup:** hands off knobs, **`[SHIFT] + [FUNC]` + Pad `[15]`** → **`[ENTER]`**.
+  4. **Enter steps `8` & `10` with Step Rec 1** (since `PART [5]` is a melodic Part, press `[REC]` twice for step-by-step entry): stopped on `U13`, `OCTAVE -1`, press **`[REC]`** → **`PART [5]`** → **`[REC]` again** (`STEP REC` lights, `1-1 00`) → **`[PLAY]`** → **`[SCALE/MEASURE]`** to **16th** → pick **`PART [1]` (`64`)** or **`PART [2]` (`100`)**. For each bar (`1–8`):
+     - **`[FWD / REST]` × 7** → **Pad `4`** *(step 8)* → **`[FWD / REST]` × 1** → **Pad `4`** *(step 10)* → **`[FWD / REST]` × 6** *(advances to next bar!)*
+     - *(Slip? **`[SHIFT] + [BWD / TIE]`** undoes the last step.)* Press **`[STOP]`** after bar `8`.
 
 ---
 
@@ -270,17 +304,17 @@ Copy `U13` → `U14` and erase the kick and snares so you can float in atmospher
     - Hold **`[SHIFT]` + `[TRANSPOSE/ERASE]`** until `CURRENT` shows **`ErS`**.
     - **Hold Pad `2` (kick), Pad `4` (main snare) and Pad `6` (ghost snare)** across all 8 bars *(or hold `2` and `6` together — holding two pads erases everything between them, clearing `2, 3, 4, 5, 6` in one sweep while keeping hats `8`, tamb `10`, open hat `12` and ride untouched!)*.
     - Release pads, press **`[EXIT]`**, then **`[STOP]`** in the blank Loop Rest bar.
-17. **Map `U14` & `U13` to Pattern Set Pads 1 & 2** (Intro on Pad 1, Drop on Pad 2!):
-    - Press **`[PTN SET]`** (lit). *(Pick a fresh set with `OCTAVE [-]`/`[+]` so you don't overwrite your Deep House set!)*
-    - Select **`U14`**, then **hold `[PTN SET]` + press Pad `[1]`**.
-    - Select **`U13`**, then **hold `[PTN SET]` + press Pad `[2]`**.
-    - Press **`[PTN SET]`** again (dark) when you want to play melodies on the pads.
+    - *(Used Route B for the grimy ghost snare on `PART [5]`? Either wipe `PART [5]` on `U14` with `[SHIFT] + [FUNC]` + Pad `[3]` → only `PART [5]` → bar `1` → `ALL` → `[ENTER]` ×2, or leave it in and mute `PART [5]` live!)*
+17. **Mix `U14 ↔ U13` in Real Time with One Click of `[VALUE]`** *(no Pattern Set needed!)*:
+    - Keep **`PTN/SONG`** lit and **`[PTN SET]` dark** so your 16 pads stay free for melodies the entire jam.
+    - Because `U13` and `U14` sit right next to each other, turning **`[VALUE]` one click left** while `U14` plays queues **`U13`** in `NEXT` and drops seamlessly on bar 1!
+    - Turn **`[VALUE]` one click right** anytime to queue **`U14`** back in for the breakdown. *(If you ever want Pattern Set pads instead, see [next_steps.md](./next_steps.md) §5.)*
 
 ---
 
 ## Phase 7: Five Rounds of Live Tweaking & Freestyle
 
-Start on **`U14`** (*The Sky Break*) and hit **`[PLAY]`**. Let the pads wash over you for 8 bars, then light `[PTN SET]` and hit **Pad `2`** to drop **`U13`** (*The Roller*)!
+Start on **`U14`** (*The Sky Break*) with **`PTN/SONG`** lit and **`[PTN SET]` dark**, then hit **`[PLAY]`**. Let the pads wash over you for 8 bars, then turn **`[VALUE]` one click left** to drop **`U13`** (*The Roller*)!
 
 ### Round 1 — The Bukem Underwater Drop *(Filter + Hall + Flanger)*
 *Classic Good Looking live drama: pull the whole horizon underwater, then burst back into sunlight on bar 1.*
@@ -288,7 +322,7 @@ Start on **`U14`** (*The Sky Break*) and hit **`[PLAY]`**. Let the pads wash ove
 - Select **`PART [2]`** (`jungle pad`), **`[FUNC]` dark**:
   - Slowly close **`CUTOFF`** down to `-40` while raising **`RESONANCE`** to `+30`.
   - Flip the Chorus unit into a classic '90s liquid **jet-sweep**: hold **`[SHIFT]` + Pad `[7]`** → turn `[VALUE]` to **`Flanger`** → `[EXIT]`. Press **`[EFFECT]`** (lit = Flanger/Chorus), `[FUNC]` dark, and slowly sweep **`TIME/RATE`** while `U14` floats! *(Switch back to `Chorus 2` anytime.)*
-  - On bar 7 of `U14`, queue **`U13`** (Pad `2`) and sweep **`CUTOFF`** wide open (`+25`) right into the crash on bar 1!
+  - On bar 7 of `U14`, turn **`[VALUE]` one click left** to queue **`U13`** and sweep **`CUTOFF`** wide open (`+25`) right into the crash on bar 1!
 - Try the same filter drop on **`PART [R]`** (Drums!): roll `CUTOFF` down to `-35` for 2 bars at the end of `U13` like a DJ low-pass filter, then snap it right back to `0` on bar 1!
 
 ### Round 2 — The Calibre Sub Glide & Breathing Pad *(Portamento + LFO + Envelope)*
