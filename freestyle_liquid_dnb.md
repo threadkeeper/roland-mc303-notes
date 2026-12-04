@@ -11,7 +11,7 @@ At `172.0` BPM, 8 bars = **11 seconds** per pass — fast to lay down, zero tedi
 
 **No rules:** every break, chord voicing and sub line below is a **starting spark**, not a strict sheet. Strip hits, swap tones mid-loop, hold a pad for 16 bars, drop the drums out whenever it feels right — the only rule is having fun.
 
-*Still waiting on your `SELECT [<]`, `[SHIFT]` or `OCTAVE [+]` switch repair?* See [repair.md](./repair.md) (put `SHIFT` on a pedal, use Tap Tempo near 172 BPM or 86 BPM half-time, and note that **almost every drum sound in `d06` lives at `OCTAVE -2`**!).
+*Still waiting on your `SELECT [<]`, `[SHIFT]` or `OCTAVE [+]` switch repair?* See [repair.md](./repair.md) (put `SHIFT` on a pedal, steal `175.0`/`168.0` BPM in Step 6 or use Tap Tempo at 172 BPM in Step 11, and note that **almost every drum sound in `d06` lives at `OCTAVE -2`**!).
 
 ---
 
@@ -50,6 +50,7 @@ At `172.0` BPM, 8 bars = **11 seconds** per pass — fast to lay down, zero tedi
 We set up **`U13`** once, then copy it to `U14` later.
 
 6. Make sure **`u13`** is selected (`PTN/SONG` lit).
+   - **`SELECT [<]` still broken? Steal a factory liquid BPM right now (before Step 7):** select Preset Pattern **`B-43`** (*Jungle Pattern 1*, **`175.0` BPM** — classic liquid roller speed) or **`C-04`** (*Jungle Pattern 12*, **`168.0` BPM** — laid-back liquid) → hold **`[SHIFT] + [FUNC]`** + Pad **`[1]`** (Pattern Copy) → turn `[VALUE]` to **`SETUP`** → **`[ENTER]`** → turn `[VALUE]` to **`U13`** → **`[ENTER]`** (`SUrE`) → **`[ENTER]`**. Then select **`U13`** (`[VALUE]` to `U13`). `U13` now holds that exact BPM with zero notes, and you can skip Step 11! *(Steps 7–10 replace the Tones and knobs.)*
 7. Press **`[PART SELECT]`** (lit steadily). Load these five sounds (`PART` → `SELECT` to **`TONE`** → **`[VALUE]`**):
    - **`PART [R]`** → **`d06`** (`Jungle Set`)
    - **`PART [1]`** → **`t10-03`** (`e.piano 1`)
@@ -87,6 +88,7 @@ We set up **`U13`** once, then copy it to `U14` later.
       - **`PART [2]`**: **`85`** *(massive liquid pad!)*
       - **`PART [R]`**, **`[3]`**, **`[4]`**: **`0`** (or **`45`** on Part 4). Press **`[EXIT]`**.
 11. **Set Tempo to `172.0` BPM:** `SELECT` → **`TEMPO`** → hold `[SHIFT]` + `[VALUE]` to **`172.0`**. *(Do not change patterns yet.)*
+    - **`SELECT [<]` broken?** If you stole `175.0`/`168.0` from `B-43`/`C-04` in Step 6, **skip this step**—it's already set. Otherwise use **Tap Tempo**: set a phone metronome to **`172` BPM** and press **`[TAP / LOOP REST]`** **4 times** in time (works even when `TEMPO` isn't lit; manual p. 15). **Tap full `172` beats, not `86` half-time**—otherwise the MC-303 sets itself to 86 BPM! Step 13 locks it in.
 12. **Set Metronome & Recording Grid (one-time):**
     - Metronome: hold **`[SHIFT]` + Pad `[16]`** → `SELECT [>]` **five times** → **`rEC`** → `[EXIT]`. *(`[FUNC] + [SCALE/MEASURE]` toggles click anytime.)*
     - Grid resolution: hold **`[SHIFT]` + Pad `[2]`** → **`16`** → `[EXIT]`.
@@ -101,7 +103,7 @@ We set up **`U13`** once, then copy it to `U14` later.
 2. **Set Octave:** press **`OCTAVE [-] / [+]`** to the card's octave. Tap pads once to hear the hits.
 3. **Arm:** press **`[REC]`** (blinks). Check **`bEt 4-4`**, **`LGH 8`**, **`Cnt 1`**, **`LoP on`** with `SELECT` and `[VALUE]`. Press the card's **`PART`** button again.
 4. **Quantize:** press **`[QUANTIZE]`** until **GRID** is lit *(for drums, chords, bass)* — or **all dark** for pad/freestyle.
-5. **Tempo comfort (optional):** if `172.0` feels fast for drum passes, lower `TEMPO` to **`130.0`** before pressing `[PLAY]`. **Never run Setup Write while slowed!** Turn `TEMPO` back to `172.0` right after.
+5. **Tempo comfort (optional):** if `172.0` feels fast for drum passes, lower `TEMPO` to **`130.0`** before pressing `[PLAY]` (or with `SELECT [<]` broken, tap **`[TAP]`** 4 times at a relaxed ~130 BPM—works only *after* Step 13 has saved your fast BPM). **Never run Setup Write while slowed!** Restore `172.0` right after (or flip to another pattern and back to `U13` to reload its saved BPM).
 6. **Play & Stop:** press **`[PLAY]`**, wait 4 clicks, play **bars 1–8**, then press **`[STOP]`** in the blank 9th Loop Rest bar. *(Hands off the knobs!)*
 
 > **Alternative for Drums (TR Drum Grid):** prefer lighting up steps like a TR-909 instead of tapping at 172 BPM? After pressing `[REC]` and `PART [R]`, press **`[REC]` a second time** (`STEP REC` lights) → **`[PLAY]`**. Hold `[SHIFT]` + tap a drum pad to select it, release `[SHIFT]`, then toggle steps `1–16` live! Use `[FWD]`/`[BWD]` to step across bars 1–8 (see [record_cheat.md](./record_cheat.md) §4D).

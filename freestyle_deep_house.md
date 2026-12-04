@@ -11,7 +11,7 @@
 
 **No rules:** every melody, bassline and tweak below is a **launchpad**, not a test. Bend the rhythm, swap tones mid-jam, miss a beat and make it a jazz turn — the only rule is having fun.
 
-*Still waiting on your `SELECT [<]`, `[SHIFT]` or `OCTAVE [+]` switch repair?* See [repair.md](./repair.md) (put `SHIFT` on a pedal, use Tap Tempo for ~119 BPM, and work from highest octave down).
+*Still waiting on your `SELECT [<]`, `[SHIFT]` or `OCTAVE [+]` switch repair?* See [repair.md](./repair.md) (put `SHIFT` on a pedal, steal exact `119.0` BPM from `B-01` in Step 6 or use Tap Tempo in Step 11, and work from highest octave down).
 
 ---
 
@@ -49,6 +49,7 @@
 We set up **`U11`** once — sounds, LFO routing, Portamento, effects and tempo — then copy it to `U12` later so you never repeat setup.
 
 6. Make sure **`u11`** is selected (`PTN/SONG` lit).
+   - **`SELECT [<]` still broken? Steal exact `119.0` BPM right now (before Step 7):** select Preset Pattern **`B-01`** (*Techno Pattern 1*, `119.0` BPM — or **`B-23`**, *House Pattern 15*, also `119.0`) → hold **`[SHIFT] + [FUNC]`** + Pad **`[1]`** (Pattern Copy) → turn `[VALUE]` to **`SETUP`** → **`[ENTER]`** → turn `[VALUE]` to **`U11`** → **`[ENTER]`** (`SUrE`) → **`[ENTER]`**. Then select **`U11`** (`[VALUE]` to `U11`). `U11` now holds exact **`119.0` BPM** with zero notes, and you can skip Step 11! *(You still overwrite the Tones and knobs in Steps 7–10.)*
 7. Press **`[PART SELECT]`** (lit steadily). Load these five sounds (`PART` → `SELECT` to **`TONE`** → **`[VALUE]`**; hold `[SHIFT]` while turning to jump tens):
    - **`PART [R]`** → **`d07`** (`House Set`)
    - **`PART [1]`** → **`t10-03`** (`e.piano 1`)
@@ -87,6 +88,7 @@ We set up **`U11`** once — sounds, LFO routing, Portamento, effects and tempo 
       - **`PART [2]`**: **`75`** *(wide Juno-style pad)*
       - **`PART [R]`**, **`[3]`**, **`[4]`**: **`0`** (or **`40`** on Part 4 if you like). Press **`[EXIT]`**.
 11. **Set Tempo to `119.0` BPM:** `SELECT` → **`TEMPO`** → hold `[SHIFT]` + `[VALUE]` to **`119.0`**. *(Do not change patterns yet.)*
+    - **`SELECT [<]` broken?** If you stole `119.0` from `B-01` in Step 6, **skip this step**—it's already set. Otherwise use **Tap Tempo**: set a phone metronome to **`119` BPM** and press **`[TAP / LOOP REST]`** **4 times** in time (works even when `TEMPO` isn't lit; manual p. 15). Step 13 locks it in.
 12. **Set Metronome & Recording Grid (one-time):**
     - Metronome: hold **`[SHIFT]` + Pad `[16]`** → `SELECT [>]` **five times** → **`rEC`** → `[EXIT]`. *(`[FUNC] + [SCALE/MEASURE]` toggles click anytime.)*
     - Grid resolution: hold **`[SHIFT]` + Pad `[2]`** → **`16`** → `[EXIT]`.
