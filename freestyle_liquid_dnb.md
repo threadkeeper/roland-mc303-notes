@@ -7,7 +7,7 @@ At `172.0` BPM, 8 bars = **11 seconds** per pass — fast to lay down, zero tedi
 
 > **Vibe & inspiration:** Built in the spirit of **LTJ Bukem** (*Good Looking / Logical Progression* — lush Roland D-50/JV-style pads, jazz rides, shakuhachi flute), **Calibre** (warm restraint, melodic gliding sub-bass, dubby space), **Lenzman** & **LSB** (late-night Rhodes 9th chords, soulful vocal haze, smooth rolling two-step) and **London Elektricity** (organic live interplay over fast drums).
 
-> **Verification note:** Button sequences, Part parameters (`PORTAMENTO`, `LFO`, `ENVELOPE`, effects, `SHUFFLE`, `TRANSPOSE`) and the **Rhythm Set `d06` (`Jungle Set`)** pad map are cross-checked against the 1996 Roland MC-303 Owner's Manual (pp. 14–35, 38–41, 46–66, 90–91, 98), [record_cheat.md](./record_cheat.md) and [next_steps.md](./next_steps.md). Tone codes follow [sample_bank.md](./sample_bank.md). The TR Drum Grid (`Step Rec 2`), `PART [R–3]` drum-velocity mixing and `PART [5]` grimy ghost snare (`t27-02`, `OCTAVE -1`, Pad `4`) have been confirmed on hardware; the remaining sections are untested on a physical unit and unverified display strings or shortcuts are marked *(unconfirmed)*.
+> **Verification note:** Button sequences, Part parameters (`PORTAMENTO`, `LFO`, `ENVELOPE`, effects, `SHUFFLE`, `TRANSPOSE`) and the **Rhythm Set `d06` (`Jungle Set`)** pad map are cross-checked against the 1996 Roland MC-303 Owner's Manual (pp. 14–35, 38–41, 46–66, 90–91, 98), [record_cheat.md](./record_cheat.md) and [next_steps.md](./next_steps.md). Tone codes follow [sample_bank.md](./sample_bank.md). The TR Drum Grid (`Step Rec 2`), `PART [R–3]` drum-velocity mixing, `PART [5]` grimy ghost snare (`t27-02`, `OCTAVE -1`, Pad `4`) and `PART [2]` (`t08-02` `saw in saw`) have been confirmed on hardware; the remaining sections are untested on a physical unit and unverified display strings or shortcuts are marked *(unconfirmed)*.
 
 **No rules:** every break, chord voicing and sub line below is a **starting spark**, not a strict sheet. Strip hits, swap tones mid-loop, hold a pad for 16 bars, drop the drums out whenever it feels right — the only rule is having fun.
 
@@ -23,14 +23,14 @@ At `172.0` BPM, 8 bars = **11 seconds** per pass — fast to lay down, zero tedi
 - **Melodic velocity kept simple:** set Pad Velocity **once** to **`100`** for Parts `1–4` and mix them live with the **`LEVEL`** knob.
 - **5 Parts** *(plus optional `PART [5]` for a filtered grimy ghost snare, leaving `6–7` spare)*:
   - **`R` Drums:** **`d06`** (`Jungle Set`) — punchy `Jungle BD 1`, snappy `Jungle SD 2`, ghost `Jungle SD 1`, `Real CH 1`, rolling `Jungle Tamb` & `Room OH` (all at `OCTAVE -2`!) + optional acoustic `Ride Cymbal` (`OCTAVE -1`).
-  - **`1` Rhodes:** **`t10-03`** (`e.piano 1`) — warm soulful Rhodes chords (1 voice per note, zero voice-stealing).
-  - **`2` Liquid Pad:** **`t05-09`** (`jungle pad`) — Roland's actual 1996 atmospheric DnB pad, pre-wired to the `LFO` filter knob!
+  - **`1` Rhodes:** **`t10-03`** (`e.piano 1`) — warm soulful Rhodes chords panned slightly left (`L25`; 1 voice per note, zero voice-stealing).
+  - **`2` Hypnotic Counter-Groove:** **`t08-02`** (`saw in saw`) — interlocking modulated saw texture filtered dark and panned slightly right (`R25`) so it answers the Rhodes in stereo! *(Also great with **`t14-03`** `jazz guitar`, **`t11-03`** `organ 2`, **`t14-11`** `wah guitar` or **`t05-27`** `OB soft pad`.)*
   - **`3` Gliding Sub:** **`t02-09`** (`101 bass 2`) — warm SH-101 sub-bass with **Portamento ON** (mono + Calibre glides!), tucked dark so it doubles as a pure sub *and* a growly liquid bass when you twist `CUTOFF` live. *(Want pure glass sub? Swap to `t02-12` `sine bass`.)*
   - **`4` Freestyle Toy:** **`t16-22`** (`shakuhachi`) — classic '90s Good Looking bamboo flute for live solos (with a Tone Swap menu in Round 4).
   - **`5` Grimy Ghost Snare *(optional upgrade)*:** **`t27-02`** (`jngl. SD kit 1`, Pad `4` at `OCTAVE -1`) — gives the ghost snare its own dark `CUTOFF`, tight `DECAY` and `LEVEL` knobs without dulling the rest of the kit!
 - **2 Patterns** (`8` bars each):
   - **`U13`:** full rolling liquid DnB drop.
-  - **`U14`:** copied from `U13`, kick and snares stripped out — weightless floating hats, Rhodes, `jungle pad` and sub for goosebump live drops!
+  - **`U14`:** copied from `U13`, kick and snares stripped out — weightless floating hats, Rhodes, `saw in saw` swirl and sub for goosebump live drops!
 
 ---
 
@@ -55,20 +55,21 @@ We set up **`U13`** once, then copy it to `U14` later.
 7. Press **`[PART SELECT]`** (lit steadily). Load these five sounds (`PART` → `SELECT` to **`TONE`** → **`[VALUE]`**):
    - **`PART [R]`** → **`d06`** (`Jungle Set`)
    - **`PART [1]`** → **`t10-03`** (`e.piano 1`)
-   - **`PART [2]`** → **`t05-09`** (`jungle pad`)
+   - **`PART [2]`** → **`t08-02`** (`saw in saw`) *(or spin live to `t14-03` `jazz guitar` / `t11-03` `organ 2`!)*
    - **`PART [3]`** → **`t02-09`** (`101 bass 2`)
    - **`PART [4]`** → **`t16-22`** (`shakuhachi`)
-8. **Shape the warm liquid balance** (hold **`[SHIFT] + [FUNC]`** while turning a knob to read its exact number):
+8. **Shape the warm stereo liquid balance** (hold **`[SHIFT] + [FUNC]`** while turning a knob to read its exact number):
    - **`PART [R]` (Drums):** `[FUNC]` blinking → **`LEVEL`** to **`100`**. `[FUNC]` dark → **`CUTOFF`** to **`0`** (crisp, natural rolling break).
-   - **`PART [1]` (Rhodes):** `[FUNC]` blinking → **`LEVEL`** to **`85`**. `[FUNC]` dark → **`CUTOFF`** to **`-5`** (silky warm keys).
-   - **`PART [2]` (Jungle Pad):** `[FUNC]` blinking → **`LEVEL`** to **`80`**. `[FUNC]` dark → **`CUTOFF`** to **`-10`** (lush cloud ready to bloom).
+   - **`PART [1]` (Rhodes):** `[FUNC]` blinking → **`LEVEL`** to **`85`**, **`PANPOT`** to **`L25`** (slightly left for stereo width). `[FUNC]` dark → **`CUTOFF`** to **`-5`** (silky warm keys).
+   - **`PART [2]` (`saw in saw` Counter-Groove):** `[FUNC]` blinking → **`LEVEL`** to **`85`**, **`PANPOT`** to **`R25`** (answers the Rhodes on the right!). `[FUNC]` dark → **`CUTOFF`** to **`-20`** (velvet dark warmth), **`RESONANCE`** to **`+10`**.
    - **`PART [3]` (Gliding Sub):** `[FUNC]` blinking → **`LEVEL`** to **`115`**, press **`[PORTAMENTO]`** so its LED **lights** (Mono + glide!), turn **`PORTA TIME`** to **`28`** (silky liquid slide between notes). `[FUNC]` dark → **`CUTOFF`** to **`-20`** (deep, warm sub-heavy bottom end).
    - **`PART [4]` (Freestyle Flute):** `[FUNC]` blinking → **`LEVEL`** to **`95`**. Return **`[FUNC]` dark**.
-9. **Wire the `LFO` knob on the Pad (`Part 2`) and Rhodes (`Part 1`):**
-   - Select **`PART [2]`** (`jungle pad`):
+9. **Wire the `LFO` knob on `Part 2` and Rhodes (`Part 1`):**
+   - Select **`PART [2]`** (`saw in saw`):
      - Hold **`[SHIFT]` + Pad `[9]`** (`LFO WAVE`) → **`SINE`** → `[EXIT]`.
-     - Hold **`[SHIFT]` + Pad `[11]`** (`LFO FILTER`) → **`65`** → `[EXIT]`.
-     - Press **`[LFO]`** (lit = `MOD`), turn `LFO` knob to **`15`** (slow breathing horizon).
+     - Hold **`[SHIFT]` + Pad `[11]`** (`LFO FILTER`) → **`0`** *(or try `55` later if you want filter sweeps!)* → `[EXIT]`.
+     - Hold **`[SHIFT]` + Pad `[12]`** (`LFO AMP`) → **`50`** (warm pulsing tremolo) → `[EXIT]`.
+     - Press **`[LFO]`** (lit = `MOD`), turn `LFO` knob to **`35`**.
    - Select **`PART [1]`** (`e.piano 1`):
      - Hold **`[SHIFT]` + Pad `[9]`** (`LFO WAVE`) → **`SINE`** → `[EXIT]`.
      - Hold **`[SHIFT]` + Pad `[12]`** (`LFO AMP`) → **`45`** (warm Rhodes tremolo) → `[EXIT]`.
@@ -79,14 +80,14 @@ We set up **`U13`** once, then copy it to `U14` later.
     - **Reverb Per Part:** hold **`[SHIFT]` + Pad `[6]`**:
       - **`PART [R]`**: **`0`** *(keep breaks tight & punchy)*
       - **`PART [1]`**: **`55`** *(floating Rhodes)*
-      - **`PART [2]`**: **`95`** *(huge Good Looking sky wash!)*
+      - **`PART [2]`**: **`60`** *(warm, intimate room haze that keeps the groove tight)*
       - **`PART [3]`**: **`0`** *(sub bass stays bone dry)*
       - **`PART [4]`**: **`90`** *(dreamy flute/vocal solos!)*
       - Press **`[EXIT]`**.
     - **Chorus Type & Width:** hold **`[SHIFT]` + Pad `[7]`** → **`Chorus 2`** *(or try **`Flanger`** live in Round 1!)* → `[EXIT]`. Press **`[EFFECT]`** so it **lights** (Flanger/Chorus). `[FUNC]` dark → `TIME/RATE` to **`~30`**. `[FUNC]` blinking → `EFX LEVEL` to **`~70`**. Return **`[FUNC]` dark**.
     - **Chorus Per Part:** hold **`[SHIFT]` + Pad `[8]`**:
       - **`PART [1]`**: **`55`** *(wide stereo Rhodes)*
-      - **`PART [2]`**: **`85`** *(massive liquid pad!)*
+      - **`PART [2]`**: **`70`** *(thick, lush stereo width!)*
       - **`PART [R]`**, **`[3]`**, **`[4]`**: **`0`** (or **`45`** on Part 4). Press **`[EXIT]`**.
 11. **Set Tempo to `172.0` BPM:** `SELECT` → **`TEMPO`** → hold `[SHIFT]` + `[VALUE]` to **`172.0`**. *(Do not change patterns yet.)*
     - **`SELECT [<]` broken?** If you stole `175.0`/`168.0` from `B-43`/`C-04` in Step 6, **skip this step**—it's already set. Otherwise use **Tap Tempo**: set a phone metronome to **`172` BPM** and press **`[TAP / LOOP REST]`** **4 times** in time (works even when `TEMPO` isn't lit; manual p. 15). **Tap full `172` beats, not `86` half-time**—otherwise the MC-303 sets itself to 86 BPM! Step 13 locks it in.
@@ -164,7 +165,7 @@ Pad  1e&a 2e&a 3e&a 4e&a
 ### Pass 2 · `U13` · Rolling Hats & Jungle Tamb (`OCTAVE -2`)
 Re-enter **`Step Rec 2`** (`[REC]` → `PART [R]` → `[REC]` → `[PLAY]`):
 
-- **`[SHIFT]` + Pad `08`** (`Real CH 1`) → **`PART [1]` (`64`)** → light **Pads `1, 3, 5, 7, 9, 11, 13, 15`** on bars `1–8`.
+- **`[SHIFT]` + Pad `08`** (`Real CH 1`) → light downbeats **`1, 5, 9, 13`** at **`PART [1]` (`64`)**, then hold **`PART [R]`** + dial **`35–40`** and light off-beats **`3, 7, 11, 15`** *(loud–soft ch-ts-ch-ts keeps the hi-hat natural instead of snippy! Prefer velvet texture? Use `OCTAVE 0` Pads `11`/`12` `Cabasa`, or move hats onto spare `PART [6]` with `t23-04` `room CH` + `ATTACK +10`!)*.
 - **`[SHIFT]` + Pad `10`** (`Jungle Tamb`) → **`PART [1]` (`64`)** *(or hold `PART [R]` + dial `50`)* → light **Pads `3, 7, 11, 15`** on bars `1–8`. *(Optional: swap step `15` on bar 8 to **`[SHIFT]` + Pad `12`** `Room OH`!)*
 
 ```text
@@ -205,7 +206,7 @@ Hit  .... ...X .X.. ....
 
 ---
 
-## Phase 5: Soulful Rhodes, Melodic Sub & Jungle Pad (`U13`)
+## Phase 5: Soulful Rhodes, Melodic Sub & Counter-Groove (`U13`)
 
 Everything melodic moves at **half-time** (1 chord every 2 bars!) — effortless to play and immediately lush.
 
@@ -279,16 +280,56 @@ Pad  1e&a 2e&a 3e&a 4e&a
 
 *(Want it ultra-minimal like Calibre? Just hold ONE note for 2 whole bars: `07` · `09` · `11` · `06`!)*
 
-### Pass 7 · `U13` · Part `2` (Jungle Pad) · `OCTAVE 0` · Velocity `100`
-Turn **`[QUANTIZE]` off** (all dark). Hold four dreamy 2-bar intervals — pure '90s liquid horizon:
+### Pass 7 · `U13` · Part `2` (`saw in saw` Counter-Groove) · `OCTAVE 0` · Velocity `100`
+Leave **`[QUANTIZE]` OFF** (all dark) so the off-beat hits lean slightly relaxed behind the beat — **that's the pocket!**
+
+- **Odd bars (`1, 3, 5, 7`):** skip beat `1` (let the Rhodes bloom), then drop a **2-finger warm stab on steps `7` and `11`** (step `11` locks right onto the second kick!).
+- **Even bars (`2, 4, 6, 8`):** answer with a **silky 2-note turn on steps `5` and `7`** (right off the snare!).
 
 ```text
 U13 · Part 2 · OCT 0
-Bars 1-2: hold 06 + 11
-Bars 3-4: hold 09 + 13
-Bars 5-6: hold 06 + 14
-Bars 7-8: hold 09 + 13
+Bar 1 (Fmaj9)
+Pad  1e&a 2e&a 3e&a 4e&a
+11   .... ..X~ ..X~ ....
+14   .... ..X~ ..X~ ....
+
+Bar 2 (soul answer)
+Pad  1e&a 2e&a 3e&a 4e&a
+09   .... X~.. .... ....
+11   .... ..X~ ~... ....
+
+Bar 3 (G6)
+Pad  1e&a 2e&a 3e&a 4e&a
+13   .... ..X~ ..X~ ....
+16   .... ..X~ ..X~ ....
+
+Bar 4 (soul answer)
+Pad  1e&a 2e&a 3e&a 4e&a
+11   .... X~.. .... ....
+13   .... ..X~ ~... ....
+
+Bar 5 (Am9)
+Pad  1e&a 2e&a 3e&a 4e&a
+11   .... ..X~ ..X~ ....
+14   .... ..X~ ..X~ ....
+
+Bar 6 (smoky drop)
+Pad  1e&a 2e&a 3e&a 4e&a
+14   .... X~.. .... ....
+13   .... ..X~ ~... ....
+
+Bar 7 (Em7)
+Pad  1e&a 2e&a 3e&a 4e&a
+09   .... ..X~ ..X~ ....
+13   .... ..X~ ..X~ ....
+
+Bar 8 (turnaround)
+Pad  1e&a 2e&a 3e&a 4e&a
+11   .... X~.. .... ....
+09   .... ..X~ ~... ....
 ```
+
+*(Tap `[TAP]` 4 times at ~125 BPM to lay this down effortlessly, then flip one click off `U13` and back to snap back to full speed! Want a smoother flavour mid-jam? Spin `PART [2]` live to **`t14-03`** `jazz guitar`, **`t11-03`** `organ 2`, **`t14-11`** `wah guitar` or **`t05-27`** `OB soft pad`.)*
 
 ---
 
@@ -319,20 +360,21 @@ Start on **`U14`** (*The Sky Break*) with **`PTN/SONG`** lit and **`[PTN SET]` d
 ### Round 1 — The Bukem Underwater Drop *(Filter + Hall + Flanger)*
 *Classic Good Looking live drama: pull the whole horizon underwater, then burst back into sunlight on bar 1.*
 
-- Select **`PART [2]`** (`jungle pad`), **`[FUNC]` dark**:
-  - Slowly close **`CUTOFF`** down to `-40` while raising **`RESONANCE`** to `+30`.
+- Select **`PART [2]`** (`saw in saw`), **`[FUNC]` dark**:
+  - Roll **`CUTOFF`** way down (`-30` to `-40`) while raising **`RESONANCE`** (`+25` to `+35`) — the interlocking saw melts into a warm, syrupy underwater pulse!
+  - Flip **`[FUNC]` blinking** and open **`RELEASE`** clockwise so its modulation tail floats right across **`U14`** (*The Sky Break*). Return **`[FUNC]` dark**.
   - Flip the Chorus unit into a classic '90s liquid **jet-sweep**: hold **`[SHIFT]` + Pad `[7]`** → turn `[VALUE]` to **`Flanger`** → `[EXIT]`. Press **`[EFFECT]`** (lit = Flanger/Chorus), `[FUNC]` dark, and slowly sweep **`TIME/RATE`** while `U14` floats! *(Switch back to `Chorus 2` anytime.)*
   - On bar 7 of `U14`, turn **`[VALUE]` one click left** to queue **`U13`** and sweep **`CUTOFF`** wide open (`+25`) right into the crash on bar 1!
 - Try the same filter drop on **`PART [R]`** (Drums!): roll `CUTOFF` down to `-35` for 2 bars at the end of `U13` like a DJ low-pass filter, then snap it right back to `0` on bar 1!
 
-### Round 2 — The Calibre Sub Glide & Breathing Pad *(Portamento + LFO + Envelope)*
+### Round 2 — The Calibre Sub Glide & Stereo Groove *(Portamento + LFO + Envelope)*
 *Calibre's tracks feel alive for six minutes with only four elements because the sub sings and the keys breathe.*
 
 - Select **`PART [3]`** (`101 bass 2`):
   - **`[FUNC]` dark**: nudge **`CUTOFF`** up from `-20` to `+10` — watch the smooth sub bloom into a warm, throaty Reese/SH-101 mid-bass! Roll it back down to `-25` when the Rhodes comes back in.
   - **`[FUNC]` blinking**: turn **`LFO/PORTA TIME`** from `28` up to `65` for huge liquid glides between F2, G2, A2 and C3! Return `[FUNC]` dark.
-- Select **`PART [2]`** (`jungle pad`), **`[FUNC]` dark**:
-  - Press **`[LFO]`** (lit = `MOD`) → push `LFO` knob clockwise (`40` → `80`) for hypnotic floating filter waves.
+- Select **`PART [2]`** (`saw in saw`), **`[FUNC]` dark**:
+  - Press **`[LFO]`** (lit = `MOD`) → push `LFO` knob clockwise (`40` → `85`) for hypnotic pulsing tremolo waves.
   - Press **`[LFO]`** (dark = `RATE`) → dial it ultra-slow (`-35`) for massive 4-bar swells, or faster (`+15`) for fluttering ripples!
 - Select **`PART [1]`** (Rhodes):
   - **`[FUNC]` blinking**: open **`ENVELOPE/RELEASE`** clockwise so chords melt into the `Hall 2` reverb like a Fender Rhodes sustain pedal. Return `[FUNC]` dark.
@@ -345,7 +387,7 @@ Start on **`U14`** (*The Sky Break*) with **`PTN/SONG`** lit and **`[PTN SET]` d
   - Mute **`PART [2]`** (**HH**) → heavy, stripped Calibre kick-and-snare dub pocket.
   - Mute **`PART [R]`** (**BD**) alone for 2 bars before bar 1 for instant jungle build-up tension.
 - **Instrument Mutes (`[PART MUTE]`):** press **`[PART MUTE]`** (lit):
-  - Mute **`PART [1]`** (Rhodes) and **`PART [2]`** (`jungle pad`) → raw, rolling **drums + sub-bass** dark-roller section!
+  - Mute **`PART [1]`** (Rhodes) and **`PART [2]`** (`saw in saw`) → raw, rolling **drums + sub-bass** dark-roller section!
   - Mute **`PART [R]`** (drums) → instant liquid breakdown anywhere, even inside `U13`.
   - Press **`[PART SELECT]`** when done.
 - **Human Breakbeat Swing (`SHUFFLE`):** hold **`[SHIFT]` + Pad `[4]`** → **`3.16`** → `[EXIT]`. Press **`[QUANTIZE]`** until **`SHUFFLE`** lights (`[FUNC]` dark) and nudge **`TIMING`** from `50%` to **`~56%`** — feel the ghost snares and hats breathe like a live drummer!
@@ -380,7 +422,7 @@ Extra high + silky 9th
 - **`t12-02`** (`vibraphone`) — shimmery jazzy chords & melodies.
 - **`t01-15`** (`tri lead 1`) — silky synth lead with `PORTAMENTO` ON!
 
-**Bonus Tone Swap for Part `2` (Pad):** try spinning Part `2` live between **`t05-09`** (`jungle pad`), **`t05-12`** (`ambient pad`), **`t05-16`** (`fantasia` — classic D-50 sparkle!) and **`t07-10`** (`auhbient` — lush choir haze).
+**Bonus Tone Swap for Part `2` (Counter-Groove):** try spinning Part `2` live between **`t08-02`** (`saw in saw` — dark interlocking hypnosis), **`t14-03`** (`jazz guitar` — silky neo-soul), **`t11-03`** (`organ 2` — warm jazz Hammond), **`t14-11`** (`wah guitar` — funky bounce), **`t05-27`** (`OB soft pad`) and **`t06-07`** (`syn.strings 3`).
 
 **Want a fresh bassline mid-jam?** Erase Part `3` (`[SHIFT]+[FUNC]` + Pad `[3]` → only `PART [3]` → bar `1` → `ALL` → `[ENTER]` ×2) and improvise a new 8-bar sub on **`OCTAVE -2`** using Pads **`07`** (F2), **`09`** (G2), **`11`** (A2), **`06`** (E2), **`14`** (C3):
 
@@ -388,9 +430,9 @@ Extra high + silky 9th
 - *Alternate Sub 2 (808 Drop):* leave bar 1 beat 1 silent, drop a huge sustained note on step **`3`** or **`5`** — pure Calibre / Lenzman tension!
 
 ### Round 5 — Bake Your Best Tweaks Permanently *(Optional)*
-Want to lock in a favourite filter sweep, pad LFO ride or bassline `CUTOFF` growl permanently? Use the 3-pass `Loop Rest` routine from [record_cheat.md](./record_cheat.md) Section 5:
+Want to lock in a favourite filter sweep, `saw in saw` resonance ride or bassline `CUTOFF` growl permanently? Use the 3-pass `Loop Rest` routine from [record_cheat.md](./record_cheat.md) Section 5:
 
-1. Press **`[STOP]`**, select **`U13`** (or **`U14`**), select the Part to automate (e.g. **`PART [2]`** `jungle pad` or **`PART [3]`** sub).
+1. Press **`[STOP]`**, select **`U13`** (or **`U14`**), select the Part to automate (e.g. **`PART [2]`** `saw in saw` or **`PART [3]`** sub).
 2. Press **`[REC]`** (`LGH 8`, `Cnt 1`, `LoP on`), confirm your **`PART`**, press **`[PLAY]`**.
 3. **Pass 1 (`[FUNC]` dark):** sweep **`CUTOFF`** and **`RESONANCE`** over bars 1–8.
 4. **Pass 2 (`[FUNC]` dark, wait through blank bar 9):** ride **`LFO MOD` / `RATE`** or **`ENVELOPE`**.
@@ -402,9 +444,52 @@ Want to lock in a favourite filter sweep, pad LFO ride or bassline `CUTOFF` grow
 
 ---
 
+## Phase 8: Record a Song (`S-5`) & Capture Your Live Tweaks
+
+> **Good to know about MC-303 Songs (manual pp. 68–69):** `SONG` mode stores **only the order of patterns** plus your master tempo and overall Reverb + Chorus/Flanger settings. **The MC-303 cannot record live knob tweaks, mutes or pad solos inside `SONG` mode.** Instead, chaining `U14` & `U13` into **`S-5`** automatically handles every intro, drop and breakdown for you (and permanently locks in your `Hall 2` + `Chorus 2` settings!), freeing both hands to tweak filters, mutes, Flanger sweeps, `[TRANSPOSE]` and solos live into an external recorder.
+
+### Part A — Chain `U14` & `U13` into Song `S-5` (~2:36)
+*(Leaves `S-1`–`S-4` untouched. Check `S-5` shows `NEXT = ---` before recording; if it holds a song you want to keep, pick any empty `S-6`–`S-10` instead.)*
+
+18. **Pre-load your exact BPM & effects:** stopped in **`PATTERN`** mode, select **`U13`** (loads your saved `172.0` / `175.0` / `168.0` BPM) and confirm your `Hall 2` Reverb and `Chorus 2` settings from Step 10 sound right.
+19. **Switch to `SONG` mode:** press **`[PLAY MODE]`** until **`SONG`** is lit, make sure **`PTN/SONG`** is lit, and turn **`[VALUE]`** to **`S-5`**. Check `NEXT` shows **`---`** (empty).
+20. **Arm Song Recording:** press **`[REC]`** (`STEP REC` lights). *(If **`SnG / CLr`** appears, `S-5` already has steps: press **`[EXIT]`** to cancel and pick another empty Song, or **`[ENTER]`** only if those steps are disposable.)*
+21. **Start entering steps:** press **`[PLAY]`**. `CURRENT` shows step **`1`**.
+22. **Enter your pattern chain** (turn **`[VALUE]`** to the pattern → press **`[ENTER]`** for each step; slip up? **`[SHIFT] + [BWD]`** steps back):
+
+```text
+S-5 · 14 steps · 112 bars
+01 U14  Sky Break intro
+02 U14  Build (sweep!)
+03 U13  Drop 1 (roller)
+04 U13  Drop 1 (groove)
+05 U13  Drop 1 (tweak)
+06 U13  Drop 1 (ride)
+07 U14  Mid Sky Break
+08 U14  Float & build
+09 U13  Drop 2 (roller)
+10 U13  Drop 2 (solo!)
+11 U13  Drop 2 (lift!)
+12 U13  Drop 2 (peak)
+13 U14  Sky outro
+14 U14  Fade out
+```
+
+*(Make it shorter or longer — up to 999 steps! Every 8-bar step adds **11 seconds** at `172.0` BPM.)*
+
+23. **Finish:** press **`[STOP]`** after your last **`[ENTER]`**.
+24. **Lock in BPM + Reverb & Chorus (`Song Setup Write`):** with **`S-5`** selected and stopped (and your `Hall 2` + `Chorus 2` set how you want them), hold **`[SHIFT] + [FUNC]`**, press Pad **`[15]`** (`SUrE`), then press **`[ENTER]`**. *(Do not touch `[TAP]` before this if `SELECT [<]` is broken — `S-5` inherits the exact BPM loaded in Step 18!)*
+25. **Play it back:** press **`[SHIFT] + [BWD]`** (jumps to step 1), then **`[PLAY]`**.
+
+### Part B — Record Your Live Tweaks & Swaps
+- **Best route (capture a full live performance):** plug MC-303 **OUTPUT L/R** (or **PHONES**) into your phone, laptop or audio interface, hit record on your recorder, and press **`[PLAY]`** on **`S-5`** (for automatic `U14 ↔ U13` drops while both hands work `CUTOFF`, `RESONANCE`, `Flanger`, `PORTA TIME`, `[RHYTHM MUTE]`, `[PART MUTE]`, `[TRANSPOSE]` and `PART [4]` solos!) — **or** stay in `PATTERN` mode and flip `U14 ↔ U13` live with one click of **`[VALUE]`** whenever the moment hits.
+- **Want mute-only sections built right into `S-5` (hands-free)?** Save **Variation Patterns (`L01`, `L02`…)** of `U13` or `U14` with Parts/drums muted (`[SHIFT] + [FUNC]` + Pad `[13]` → pick `L01` → `[ENTER]` ×2; see [next_steps.md](./next_steps.md) §5), then chain `L01`/`L02` right alongside `U13`/`U14` in Step 22!
+
+---
+
 ## When You're Done (Quick Cleanup)
 
 - **Reset `OCTAVE` to `0`**, turn **`[TRANSPOSE]`**, **`[ARPEGGIO ON]`** and **`[QUANTIZE]`** off.
 - **Restore Pad Velocity** to the number you noted in Step 5 (`[SHIFT]` + Pad `[16]` → `SELECT [>]` ×7 → `[VALUE]` → `[EXIT]`).
 - **Un-mute all Parts & Rhythm groups** (`[PART MUTE]` and `[RHYTHM MUTE]`, then back to `[PART SELECT]`).
-- **Keep your jam safe:** `U13` and `U14` stay saved in memory. Overall Delay/Reverb and Chorus types/master levels live in Song Setup if you ever chain them into a Song ([next_steps.md](./next_steps.md) §2 & §4); Part effect sends are already saved inside `U13` and `U14`.
+- **Keep your jam safe:** `U13`, `U14` and Song `S-5` stay saved in memory, and Step 24's Song Setup Write permanently stored your tempo plus overall Reverb and Chorus settings inside `S-5`. Do not delete `U13` or `U14`: `S-5` plays those patterns rather than separate copies.

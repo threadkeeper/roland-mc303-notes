@@ -334,9 +334,50 @@ Stumbled on a filter/LFO/freestyle pass you want to keep forever? Use the 3-pass
 
 ---
 
+## Phase 8: Record a Song (`S-4`) & Capture Your Live Tweaks
+
+> **Good to know about MC-303 Songs (manual pp. 68–69):** `SONG` mode stores **only the order of patterns** plus your master tempo and overall Delay/Reverb + Chorus settings. **The MC-303 cannot record live knob tweaks, mutes or pad solos inside `SONG` mode.** Instead, chaining `U11` & `U12` into **`S-4`** automatically switches between groove and breakdown for you (and locks in your Dub Delay + Chorus!), freeing both hands to tweak live into an external recorder — or build a full hands-free arrangement.
+
+### Part A — Chain `U11` & `U12` into Song `S-4` (~3:13)
+*(Leaves `S-1`, `S-2` and `S-3` untouched. Check `S-4` shows `NEXT = ---` before recording; if it holds a song you want to keep, pick any empty `S-6`–`S-10` instead.)*
+
+18. **Pre-load your exact BPM & effects:** stopped in **`PATTERN`** mode, select **`U11`** (loads your saved `119.0` BPM) and confirm your Dub Delay and Chorus settings from Step 10 are how you want them.
+19. **Switch to `SONG` mode:** press **`[PLAY MODE]`** until **`SONG`** is lit, make sure **`PTN/SONG`** is lit, and turn **`[VALUE]`** to **`S-4`**. Check `NEXT` shows **`---`** (empty).
+20. **Arm Song Recording:** press **`[REC]`** (`STEP REC` lights). *(If **`SnG / CLr`** appears, `S-4` already has steps: press **`[EXIT]`** to cancel and pick another empty Song, or **`[ENTER]`** only if those steps are disposable.)*
+21. **Start entering steps:** press **`[PLAY]`**. `CURRENT` shows step **`1`**.
+22. **Enter your pattern chain** (turn **`[VALUE]`** to the pattern → press **`[ENTER]`** for each step; slip up? **`[SHIFT] + [BWD]`** steps back):
+
+```text
+S-4 · 12 steps · 96 bars
+01 U12  Intro dub break
+02 U11  Groove 1 (drop!)
+03 U11  Groove 1 (build)
+04 U11  Groove 1 (peak)
+05 U12  Dub breakdown
+06 U12  Deep float
+07 U11  Groove 2 (drop!)
+08 U11  Groove 2 (solo)
+09 U11  Groove 2 (ride)
+10 U12  Tease break
+11 U11  Final roll
+12 U12  Outro fade
+```
+
+*(Make it shorter or longer — up to 999 steps! Every 8-bar step adds **16 seconds** at `119.0` BPM.)*
+
+23. **Finish:** press **`[STOP]`** after your last **`[ENTER]`**.
+24. **Lock in BPM + Dub Delay & Chorus (`Song Setup Write`):** with **`S-4`** selected and stopped (and your Delay/Chorus set how you want them), hold **`[SHIFT] + [FUNC]`**, press Pad **`[15]`** (`SUrE`), then press **`[ENTER]`**. *(Do not touch `[TAP]` before this if `SELECT [<]` is broken — `S-4` inherits the exact `119.0` BPM loaded in Step 18!)*
+25. **Play it back:** press **`[SHIFT] + [BWD]`** (jumps to step 1), then **`[PLAY]`**.
+
+### Part B — Record Your Live Tweaks & Swaps
+- **Best route (capture a full live performance):** plug MC-303 **OUTPUT L/R** (or **PHONES**) into your phone, laptop or audio interface, press record on your recorder, and hit **`[PLAY]`** on **`S-4`** (for automatic `U11 ↔ U12` switches while both hands ride `CUTOFF`, `RESONANCE`, Delay `TIME/RATE`, `LFO`, `[RHYTHM MUTE]`, `[PART MUTE]` and `PART [4]` solos!) — **or** stay in `PATTERN` mode and flip `U11 ↔ U12` yourself on the fly whenever the vibe feels right.
+- **Want mute-only sections built right into `S-4` (hands-free)?** Save **Variation Patterns (`L01`, `L02`…)** of `U11` or `U12` with Parts/drums muted (`[SHIFT] + [FUNC]` + Pad `[13]` → pick `L01` → `[ENTER]` ×2; see [next_steps.md](./next_steps.md) §5), then chain `L01`/`L02` right alongside `U11`/`U12` in Step 22!
+
+---
+
 ## When You're Done (Quick Cleanup)
 
 - **Reset `OCTAVE` to `0`** (neither LED lit) and turn **`[QUANTIZE]`** off if you want straight playback next time.
 - **Restore Pad Velocity** to the number you noted in Step 5 (`[SHIFT]` + Pad `[16]` → `SELECT [>]` ×7 → `[VALUE]` → `[EXIT]`).
 - **Un-mute all Parts & Rhythm groups** (`[PART MUTE]` and `[RHYTHM MUTE]`, then back to `[PART SELECT]`).
-- **Keep your jam safe:** `U11` and `U12` stay in memory as soon as you stop. Note that overall Delay/Reverb and Chorus **types & master levels** live in the **Song Setup** if you ever chain `U11`/`U12` into a Song (see [next_steps.md](./next_steps.md) §2 & §4); inside Pattern mode, Part effect levels are already saved in `U11` and `U12`.
+- **Keep your jam safe:** `U11`, `U12` and Song `S-4` stay saved in memory, and Step 24's Song Setup Write permanently stored your tempo plus overall Delay and Chorus settings inside `S-4`. Do not delete `U11` or `U12`: `S-4` plays those patterns rather than separate copies.
